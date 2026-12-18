@@ -1,0 +1,17 @@
+tiers:
+  LT5: 12
+  HT5: 14
+  LT4: 16
+  HT4: 18
+  LT3: 20
+  HT3: 25
+  LT2: 30
+  HT2: 40
+  LT1: 50
+  HT1: 60
+
+arena:
+  spawn1: {}
+  spawn2: {}
+
+data: {}
